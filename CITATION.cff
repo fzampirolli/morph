@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use morph.py or this course material, please cite the article below."
+title: "morph.py: a practical Digital Image Processing course"
+type: software
+authors:
+  - family-names: Zampirolli
+    given-names: Francisco de Assis
+    affiliation: "Universidade Federal do ABC (UFABC)"
+    orcid: "https://orcid.org/0000-0002-7707-1793"
+repository-code: "https://github.com/fzampirolli/morph"
+keywords:
+  - image processing
+  - mathematical morphology
+  - computing education
+  - python
+preferred-citation:
+  type: article
+  title: "Teaching Hands-On Digital Image Processing with morph.py: Methods and Comprehensive Results"
+  authors:
+    - family-names: Zampirolli
+      given-names: Francisco de Assis
+      orcid: "https://orcid.org/0000-0002-7707-1793"
+    - family-names: Borovina Josko
+      given-names: João Marcelo
+      orcid: "https://orcid.org/0000-0002-8654-5866"
+    - family-names: Teubl
+      given-names: Fernando
+      orcid: "https://orcid.org/0000-0002-2668-5568"
+    - family-names: Kurashima
+      given-names: Celso Setsuo
+      orcid: "https://orcid.org/0000-0002-3858-2814"
+    - family-names: de Avila Lopes
+      given-names: Renato
+      orcid: "https://orcid.org/0009-0002-8108-1326"
+  journal: "Revista Brasileira de Informática na Educação"
+  volume: 33
+  start: 990
+  end: 1026
+  year: 2025
+  doi: "10.5753/rbie.2025.5009"
+references:
+  - type: conference-paper
+    title: "A Practical Digital Image Processing Course with morph.py"
+    authors:
+      - family-names: Zampirolli
+        given-names: Francisco de Assis
+      - family-names: Borovina Josko
+        given-names: João Marcelo
+      - family-names: Teubl
+        given-names: Fernando
+      - family-names: Kurashima
+        given-names: Celso Setsuo
+    collection-title: "Simpósio Brasileiro de Educação em Computação (EduComp)"
+    year: 2024
+    doi: "10.5753/educomp.2024.237274"
